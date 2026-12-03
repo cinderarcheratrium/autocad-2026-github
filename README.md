@@ -1,6 +1,6 @@
 # AutoCAD 2026 — Project Resources
 
-[preview](cad.jpg)
+![preview](cad.jpg)
 
 
 An independent collection of documentation, templates, examples, and workflow notes for **AutoCAD 2026** on Windows. The repository is intended to make project resources easier to find and use.
@@ -15,7 +15,6 @@ Download the available project archive and read the release notes on the [latest
   </a>
 </div>
 
-For the official AutoCAD 2026 application, licensing, system requirements, and installation support, use [Autodesk’s official website](https://www.autodesk.com/products/autocad/overview). The release linked above is a third-party project distribution and is not an Autodesk installer.
 
 ## ✨ AutoCAD 2026 workflow highlights
 
@@ -62,6 +61,3 @@ Consult Autodesk’s current system requirements before deployment because requi
 - Do not open project files from unknown sources until they have been checked by your organization’s security process.
 - Each contributor is responsible for ensuring that submitted materials can be shared publicly.
 
-## Trademark notice
-
-This independent project is not affiliated with, endorsed by, or sponsored by Autodesk, Inc. AutoCAD and Autodesk are registered trademarks of Autodesk, Inc.
