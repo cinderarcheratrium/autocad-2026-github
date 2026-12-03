@@ -1,16 +1,7 @@
 # AutoCAD 2026 — Project Resources
 
-<!-- Add a cover image here: ![AutoCAD 2026 workspace](assets/autocad-2026-cover.png) -->
+[preview](cad.jpg)
 
-> 📷 **Cover image:** place a product or workspace screenshot in `assets/` and update the link above.
-
-<!-- Add feature screenshots here:
-![2D drafting](assets/2d-drafting.png)
-![3D modeling](assets/3d-modeling.png)
-![Markup workflow](assets/markup-workflow.png)
--->
-
-> 🖼️ **Feature screenshots:** add previews of your drafting, modeling, and markup workflows when available.
 
 An independent collection of documentation, templates, examples, and workflow notes for **AutoCAD 2026** on Windows. The repository is intended to make project resources easier to find and use.
 
